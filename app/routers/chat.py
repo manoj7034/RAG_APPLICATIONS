@@ -35,7 +35,7 @@ async def chat(request: ChatRequest):
             detail=f"Failed to load vector store: {str(e)}"
         )
 
-    docs = vector_store.similarity_search(
+    docs = await vector_store.asimilarity_search(
         request.question,
         k=3
     )

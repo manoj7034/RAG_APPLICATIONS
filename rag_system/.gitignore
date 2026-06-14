@@ -1,0 +1,17 @@
+# Virtual Environment
+lang_env/
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# FAISS
+faiss_index/
+
+# Uploads
+uploads/
